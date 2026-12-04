@@ -2,7 +2,7 @@
     const API_BASE = window.XYZ_API_URL || (
       ["localhost", "127.0.0.1"].includes(location.hostname)
         ? "http://127.0.0.1:5000/api"
-        : "https://algorythm26-teamalpha.onrender.com/api"
+        : "https://algorythm26teamalpha-assets.vercel.app/api"
     );
 
     const I18N = {
